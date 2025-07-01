@@ -1,0 +1,13 @@
+# Ignore Docker environment artifacts
+.env.*
+*.log
+
+# OS files
+.DS_Store
+
+# Editor folders
+.idea/
+.vscode/
+
+# Python cache (if you add scripts)
+__pycache__/

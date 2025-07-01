@@ -1,0 +1,9 @@
+services:
+  pmm-server:
+    volumes:
+      - ${PMM_VOLUME_NAME}:/srv
+
+volumes:
+  ${PMM_VOLUME_NAME}:
+    external: true
+    name: ${PMM_VOLUME_NAME}
